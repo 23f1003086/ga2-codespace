@@ -1,0 +1,10 @@
+{
+  "name": "ga2-2f8ca7",
+  "image": "ghcr.io/devcontainers/features/python:1",
+  "features": {},
+  "postCreateCommand": "uv pip install fastapi",
+  "extensions": [
+    "astral-sh.uv",
+    "ms-python.python"
+  ]
+}
